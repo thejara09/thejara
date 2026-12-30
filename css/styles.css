@@ -1835,3 +1835,17 @@ body {
         display: none;
     }
 }
+
+/* Celular: video casi a todo el ancho */
+@media (max-width: 760px) {
+    .perfil .perfil-figura video.perfil-foto {
+        scale: 1.8;
+        transform-origin: bottom center;
+        filter: contrast(1.18);
+    }
+
+    .perfil .perfil-figura svg {
+        scale: 1.22;
+        transform-origin: bottom center;
+    }
+}
