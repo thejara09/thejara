@@ -1780,3 +1780,23 @@ body {
         padding-top: 1.5rem;
     }
 }
+
+/* Celular: la sección de la foto aparece antes */
+@media (max-width: 760px) {
+    .perfil {
+        margin-top: -15svh;
+    }
+
+    section:has(+ .perfil) {
+        padding-bottom: 1rem;
+    }
+
+    /* Evita que la sección bloquee los toques en lo que queda debajo */
+    .perfil-escena {
+        pointer-events: none;
+    }
+
+    .perfil-texto a {
+        pointer-events: auto;
+    }
+}
