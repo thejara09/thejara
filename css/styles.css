@@ -1851,3 +1851,27 @@ body {
         transform-origin: bottom center;
     }
 }
+
+
+
+/* Videos para redes con YouTube */
+.reels iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    border: 0;
+    border-radius: 6px;
+}
+
+@media (max-width: 760px) {
+    #videografia .reels {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+    }
+
+    #videografia .reels iframe {
+        flex: 0 0 60%;
+        scroll-snap-align: start;
+    }
+}
