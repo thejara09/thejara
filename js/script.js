@@ -337,11 +337,12 @@ document.querySelectorAll('.peek').forEach(peek => {
       if (activo && !quieto) descifrar(m.querySelector('text'));
     });
 
-    // 5. La foto va a la derecha (en celular baja un poco de tamaño)
-    const mueve = tramo(p, .7, .82);
-    const dx = movil ? 0 : Math.min(innerWidth * .19, (innerWidth - ancho) / 2 - 40);
-    figura.style.transformOrigin = 'bottom center';
-    figura.style.transform = `translateX(${dx * mueve}px) scale(${1 - (movil ? 0.09 : 0) * mueve})`;
+   // 5. La foto va a la derecha (en celular baja un poco de tamaño)
+const mueve = tramo(p, .7, .82);
+const dx = movil ? 0 : Math.min(innerWidth * .19, (innerWidth - ancho) / 2 - 40);
+figura.style.transformOrigin = 'bottom center';
+figura.style.transform = `translateX(${dx * mueve}px) scale(${1 - (movil ? 0.09 : 0) * mueve})`;
+figura.style.translate = movil ? `0 ${(1 - mueve) * 17}svh` : '0 0';
 
     textos.forEach((el, i) => {
       const v = tramo(p, .75 + i * .04, .84 + i * .04);
