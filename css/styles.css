@@ -1736,3 +1736,28 @@ body {
     height: 100%;
     border: 0;
 }
+
+/* Celular: 2 videos a la vez */
+@media (max-width: 760px) {
+    .ig {
+        width: 100%;
+        padding: 0 .5rem 3.5rem;
+    }
+
+    .ig-pista {
+        gap: .5rem;
+    }
+
+    .ig-video {
+        flex-basis: calc((100% - .5rem) / 2);
+    }
+
+    .ig-flecha {
+        top: auto;
+        bottom: 0;
+        translate: none;
+    }
+
+    .ig-ant { left: calc(50% - 3.2rem); }
+    .ig-sig { right: calc(50% - 3.2rem); }
+}
