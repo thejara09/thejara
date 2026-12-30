@@ -705,7 +705,7 @@ document.querySelectorAll('.peek').forEach(peek => {
     // Pega aquí los links de tus 8 videos
     const LINKS = [
         'https://www.youtube.com/shorts/bAa5S50pjy4',
-        'https://www.youtube.com/watch?v=CODIGO00002',
+        'https://www.youtube.com/shorts/GCc7lWuDU6g',
         'https://www.youtube.com/watch?v=CODIGO00003',
         'https://www.youtube.com/watch?v=CODIGO00004',
         'https://www.youtube.com/watch?v=CODIGO00005',
