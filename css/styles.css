@@ -232,7 +232,9 @@ section {
 /* En celular */
 @media (max-width:760px) {
     .clips h3 {
-        font-size: 1rem
+        font-size: 1rem;
+        margin-right: 5px;
+        
     }
 
     .clips article p {

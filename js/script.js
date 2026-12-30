@@ -14,7 +14,8 @@ function vigilar(el) {
   }));
   el.addEventListener('focusin', e => { estado.foco = e.target.matches(':focus-visible'); });
   el.addEventListener('focusout', () => { estado.foco = false; });
-  return () => estado.mouse || estado.toque || estado.foco || Date.now() < estado.hasta || visor.open;
+  return () => estado.mouse || estado.toque || estado.foco || Date.now() < estado.hasta || visor.open
+    || (window.matchMedia('(max-width: 760px)').matches && !!el.closest('#fotografia, .mega'));
 }
 
 // Permite deslizar con el dedo
