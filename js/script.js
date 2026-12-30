@@ -56,7 +56,10 @@ document.querySelectorAll('.carrusel').forEach(carrusel => {
   carrusel.querySelector('.ant').addEventListener('click', () => mover(-1));
   carrusel.querySelector('.sig').addEventListener('click', () => mover(1));
     if (!carrusel.closest('.mega')) deslizar(carrusel, mover);
-  if (!sinMovimiento) setInterval(() => { if (!enUso() && !document.hidden) mover(doble ? -1 : 1); }, INTERVALO);
+  if (!sinMovimiento) setInterval(() => {
+    const quietoEnMovil = innerWidth <= 760 && carrusel.closest('#fotografia');
+    if (!quietoEnMovil && !enUso() && !document.hidden) mover(doble ? -1 : 1);
+  }, INTERVALO);
 });
 
 // Ampliar fotos de Fotografía e Ilustración
