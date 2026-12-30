@@ -1198,8 +1198,8 @@ body {
 /* Celular: video arriba, texto abajo */
 @media (max-width:760px) {
     .perfil-figura {
-        --w: min(90vw, 44svh);
-        bottom: 32svh
+        --w: min(91vw, 50svh);
+        bottom: 20svh;
     }
 
     .perfil video.perfil-foto {
