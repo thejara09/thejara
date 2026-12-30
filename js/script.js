@@ -704,10 +704,10 @@ document.querySelectorAll('.peek').forEach(peek => {
 
     // Pega aquí los links de tus 8 videos
     const LINKS = [
-        'https://www.youtube.com/shorts/bAa5S50pjy4',
+        'https://www.youtube.com/shorts/bjCTz-24ToA',
         'https://www.youtube.com/shorts/GCc7lWuDU6g',
-        'https://www.youtube.com/watch?v=CODIGO00003',
-        'https://www.youtube.com/watch?v=CODIGO00004',
+        'https://www.youtube.com/shorts/bAa5S50pjy4',
+        'https://www.youtube.com/shorts/bjCTz-24ToA',
         'https://www.youtube.com/watch?v=CODIGO00005',
         'https://www.youtube.com/watch?v=CODIGO00006',
         'https://www.youtube.com/watch?v=CODIGO00007',
