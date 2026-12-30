@@ -1761,3 +1761,22 @@ body {
     .ig-ant { left: calc(50% - 3.2rem); }
     .ig-sig { right: calc(50% - 3.2rem); }
 }
+
+/* Celular: menos espacio alrededor de los Shorts */
+@media (max-width: 760px) {
+    #videografia {
+        padding-bottom: 1.5rem;
+    }
+
+    #reels-instagram {
+        padding: 0;
+    }
+
+    #reels-instagram .ig {
+        margin-top: 1rem;
+    }
+
+    #reels-instagram + section {
+        padding-top: 1.5rem;
+    }
+}
