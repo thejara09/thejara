@@ -316,7 +316,7 @@ document.querySelectorAll('.peek').forEach(peek => {
     const alto = figura.offsetHeight, ancho = figura.offsetWidth;
 
     // 1. La foto sube
-    foto.style.transform = `translateY(${(1 - tramo(p, 0, .24)) * (movil ? 20 : 85)}%)`;
+    foto.style.transform = `translateY(${(1 - tramo(p, 0, .24)) * (movil ? 45 : 85)}%)`;
 
     // 2. Los logos bajan, envuelven la foto y 3. se van hacia abajo
     logos.forEach((logo, i) => {
